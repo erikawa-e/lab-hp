@@ -90,7 +90,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/lab-hp/ja/access/";
           },
-        },{id: "post-真空中の電子の集団振動と光子の強い結合",
+        },{id: "post-yiran-tianがisntt2026でポスター賞を受賞しました",
+        
+          title: "Yiran TianがISNTT2026でポスター賞を受賞しました",
+        
+        description: "International School and Symposium on Nanodevices and quanTum Technologies (ISNTT2026)",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/lab-hp/ja/blog/2026/isntt2026-poster-award/";
+          
+        },
+      },{id: "post-真空中の電子の集団振動と光子の強い結合",
         
           title: "真空中の電子の集団振動と光子の強い結合",
         

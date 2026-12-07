@@ -90,7 +90,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/lab-hp/access/";
           },
-        },{id: "post-strong-coupling-between-collective-electron-oscillations-and-photons-in-vacuum",
+        },{id: "post-yiran-tian-received-a-poster-award-at-isntt2026",
+        
+          title: "Yiran Tian received a Poster Award at ISNTT2026",
+        
+        description: "International School and Symposium on Nanodevices and quanTum Technologies (ISNTT2026)",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/lab-hp/blog/2026/isntt2026-poster-award/";
+          
+        },
+      },{id: "post-strong-coupling-between-collective-electron-oscillations-and-photons-in-vacuum",
         
           title: "Strong coupling between collective electron oscillations and photons in vacuum",
         
