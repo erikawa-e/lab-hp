@@ -3,7 +3,6 @@ page_id: about
 layout: about
 title: about
 permalink: /
-subtitle: '<a href="https://sites.google.com/view/febqi/" target="_blank" style="font-size:0.85em; color:#888;">過去のHP</a>'
 
 profile:
   align: right

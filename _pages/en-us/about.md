@@ -10,8 +10,6 @@ permalink: /
 announcements:
   enabled: false
 social: false
-subtitle: <a href="https://sites.google.com/view/febqi/" target="_blank"
-  style="font-size:0.85em; color:#888;">Previous website</a>
 title: About
 latest_posts:
   enabled: true

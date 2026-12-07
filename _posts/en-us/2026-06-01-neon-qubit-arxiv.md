@@ -6,6 +6,7 @@ description: Our neon charge qubit paper is now on arXiv
 tags: publication
 categories: news
 thumbnail: /assets/img/neon-qubit.png
+home_third: true
 ---
 
 Our neon charge qubit paper is now on arXiv! We demonstrate a charge qubit on solid neon integrated in a spin-qubit compatible circuit QED platform.
