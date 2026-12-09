@@ -26,7 +26,7 @@ nav_order: 2
 |------|------|
 | RIKEN Hakubi Team Leader | Erika Kawakami &nbsp; [Email](mailto:erika.kawakami@riken.jp) &nbsp; [CV]({{ '/cv/' | relative_url }}) &nbsp; [Profile]({{ '/members/erika/' | relative_url }}) |
 | Technical Scientist | Ivan Grytsenko |
-| Postdoc | Asher Jennings &nbsp; [Profile](https://sites.google.com/view/febqi/members/ash) |
+| Postdoc | Asher Jennings &nbsp; [Profile]({{ '/members/ash/' | relative_url }}) |
 | Postdoc | Jun Wang |
 | IPA Student | Yiran Tian &nbsp; [PhD thesis](https://arxiv.org/pdf/2601.21313) |
 | Trainee | Hochan Chung |

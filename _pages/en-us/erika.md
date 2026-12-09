@@ -6,8 +6,6 @@ title: Erika Kawakami
 nav: false
 ---
 
-<p style="font-size:0.8em; color:#bbb; margin-top:-0.5rem; margin-bottom:1.5rem;"><a href="https://sites.google.com/view/febqi/members/erika" target="_blank" style="color:#bbb;">Old profile page</a></p>
-
 <div style="display:flex; gap:2rem; align-items:flex-start; flex-wrap:wrap; margin-bottom:1rem;">
   <img src="{{ '/assets/img/Erika_sax.png' | relative_url }}" alt="Erika Kawakami" style="width:180px; border-radius:8px; flex-shrink:0;">
   <div>
@@ -35,4 +33,4 @@ RIKEN Center for Quantum Computing<br>
 
 <p>Erika Kawakami received her Ph.D. from Delft University of Technology in the Netherlands and was a postdoctoral researcher at the Okinawa Institute of Science and Technology (OIST) in Japan before starting her research group at RIKEN. Her research focuses on quantum information processing using electrons on helium and solid neon.</p>
 
-<p style="font-size:0.85em; color:#888;"><a href="{{ '/assets/img/erika_photo_press.jpg' | relative_url }}" download style="color:#aaa;">Press photo available for download</a></p>
+<p style="font-size:0.85em; color:#888;">Press photos available for download: <a href="{{ '/assets/img/erika_photo_press.jpg' | relative_url }}" download style="color:#aaa;">Photo 1</a> / <a href="{{ '/assets/img/erika_photo_press2.jpg' | relative_url }}" download style="color:#aaa;">Photo 2</a></p>

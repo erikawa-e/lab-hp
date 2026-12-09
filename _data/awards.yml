@@ -1,11 +1,22 @@
+- date: "2026-12-04"
+  year: 2026
+  title_ja: "ISNTT2026 ポスター賞"
+  title_en: "ISNTT2026 Poster Award"
+  recipient_ja: "Yiran Tian"
+  recipient_en: "Yiran Tian"
+  work_ja: "局所マイクロ磁石を用いた固体ネオン上のスピン量子ビット実現へ向けて"
+  work_en: "Toward Spin Qubits on Solid Neon with Local Micromagnets"
+  institution_ja: "ISNTT2026"
+  institution_en: "ISNTT2026"
+
 - date: "2026-08-24"
   year: 2026
   title_ja: "InQuot2026 Best Presenter Award"
   title_en: "InQuot2026 Best Presenter Award"
   recipient_ja: "Yiran Tian"
   recipient_en: "Yiran Tian"
-  work_ja: "局所マイクロ磁石を用いた固体ネオン上のスピン量子ビット実現へ向けて"
-  work_en: "Toward Spin Qubits on Solid Neon with Local Micromagnets"
+  work_ja: "局所マイクロ磁石を用いた固体ネオン上のスピン量子ビット"
+  work_en: "Spin Qubits on Solid Neon with Local Micromagnets"
   institution_ja: "InQuot2026"
   institution_en: "InQuot2026"
 
