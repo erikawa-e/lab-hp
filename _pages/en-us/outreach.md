@@ -62,11 +62,12 @@ tabs: true
   <td style="white-space: nowrap; padding-right: 1em; color: #888;">{{ act.date }}</td>
   <td>
     {% if act.presenter_en_html %}{{ act.presenter_en_html }}{% else %}{{ act.presenter_html }}{% endif %}<br>
-    {{ act.title }}<br>
+    {% if act.title_en %}{{ act.title_en }}{% else %}{{ act.title }}{% endif %}<br>
     <em>{% if act.venue_en %}{{ act.venue_en }}{% else %}{{ act.venue }}{% endif %}</em>
     <div class="links">
       <span class="btn btn-sm z-depth-0" style="background-color:#f0f0f0; color:#555; cursor:default;">{{ act.format }}</span>
       {% if act.url_en %}<a href="{{ act.url_en }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Link</a>{% elsif act.url %}<a href="{{ act.url }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Link</a>{% endif %}
+      {% if act.url_zh %}<a href="{{ act.url_zh }}" class="btn btn-sm z-depth-0" role="button" target="_blank">Chinese</a>{% endif %}
     </div>
   </td>
 </tr>

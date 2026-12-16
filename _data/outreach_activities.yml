@@ -6,12 +6,16 @@
   presenter_en_html: '<span class="author"><em>Erika Kawakami</em></span>'
   title: 液体ヘリウムや固体ネオンの「浮揚電子」用い量子コンピューターの高性能量子ビットを研究
   venue: 'JSTnews「さきがける科学人」vol.168（提供：JSTnews <a href="https://www.jst.go.jp/pr/jst-news/" target="_blank">https://www.jst.go.jp/pr/jst-news/</a>）'
-  venue_en: 'JSTnews "Sakigake Kagakujin" Vol. 168 (Courtesy of JSTnews)'
+  title_en: 'Researching high-performance qubits for quantum computers using "floating electrons" on liquid helium and solid neon'
+  venue_en: 'JSTnews "Sakigake Kagakujin" Vol. 168 (Courtesy of JSTnews); English version: Science Japan (JST), Nov 11, 2026; Chinese version: Keguan Japan (JST), Oct 26, 2026'
   format: interview
-  lang: ja
   url: https://www.jst.go.jp/pr/jst-news/backnumber/2026/202610/pdf/2026_10_p16.pdf
+  url_en: https://sj.jst.go.jp/interviewsandopinions/2026/c1111-01j.html
+  url_zh: https://www.keguanjp.com/kgjp_keji/kgjp_kj_kjdx/pt20261026000013.html
   url2: assets/pdf/jstnews_2026_10_vol168.pdf
   url2_label: PDF
+  url3: https://ascii.jp/elem/000/004/440/4440336/
+  url3_label: Web
 
 - year: 2026
   date: "Sep 2026"
